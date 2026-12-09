@@ -22,11 +22,11 @@ def summarize(text, style, length):
     )
     return response.text
 
-st.title("Text Summarizer")
+st.title("Caca Text Summarizer")
 
 text = st.text_area("Paste your text here", height=250)
 style = st.selectbox("Style", ["Simple", "Formal", "Explain to a child"])
-length = st.selectbox("Length", ["One sentence", "3 bullet points", "One paragraph"])
+length = st.selectbox("Length", ["Two sentences", "5 bullet points", "Three paragraphs"])
 
 if st.button("Summarize"):
     if not text.strip():
